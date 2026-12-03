@@ -32,7 +32,7 @@ The grade of a capability is evidence, not confidence:
 | Grade | Meaning |
 |---|---|
 | `verified` | Covered by a CI-green headless test on a Linux runner. No Office installation involved. |
-| `host_limited` | Requires desktop Excel (COM). The artifact is structurally valid without it, but the value only materializes when Excel opens the file. |
+| `host_limited` | Requires desktop Excel or a separate host implementation; the headless path does not verify the native result. Opening the file alone does not create missing chart or pivot objects. |
 | `unimplemented` | Not built. Reported instead of silently degrading. |
 
 v0.1.0: headless compile, read-back verification, grid/formula/named-range/
@@ -46,7 +46,8 @@ Microsoft Graph Workbook sessions are `unimplemented` by design (proposal
 - Do not tell a user a computed number is in the file until Excel has opened
   it. openpyxl writes the formula text; it does not evaluate it.
 - Do not describe a chart or pivot as "created" — the IR declares and
-  validates them; Excel materializes them.
+  validates them, but the headless compiler does not write those objects.
+  Opening the workbook in Excel does not create them.
 - A `preflight` failure is a report, not a crash: the headless surface stays
   usable without desktop Excel.
 
