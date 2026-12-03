@@ -100,10 +100,12 @@ are `host_limited` and are reported, never faked — see `excel-capabilities`.
 
 - openpyxl does not evaluate formulas: cached values are absent until Excel
   recalculates (`excel.workbook.calculate` is `host_limited`)
-- charts and pivots declared in the IR are parsed and validated, but are not
-  rendered by the headless writer
-- the compiler raises on specs it cannot write rather than silently dropping
-  them
+- charts and pivots declared in the IR are checked for known worksheets but
+  are not written to the XLSX by the headless compiler; opening that file in
+  Excel does not create those missing objects. A validation warning may suggest
+  otherwise and must not be treated as proof of creation.
+- a feature spec naming an unknown worksheet raises an error; this check does
+  not imply that every recognized feature is written
 - conditional formatting is written as a rule; Excel renders it on open
 
 ## Agent-visible summary

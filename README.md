@@ -5,7 +5,7 @@ Excel adapter for the DCC-MCP ecosystem — the **thin application layer** over
 workbook generation from production data, headless XLSX compilation and
 read-back verification.
 
-**Status: v0.1.0 — headless path live.** The compile pipeline runs end to end
+**Status: v0.1.3 — headless path live.** The compile pipeline runs end to end
 without Excel installed: Workbook IR (`office-ir/1.0`) → headless Open XML
 compile (openpyxl) → write-then-read-back verification → structural report.
 Skill scripts execute through the dcc-mcp gateway.
@@ -15,7 +15,7 @@ Two grades of capability, and the difference is evidence:
 | Grade | What it means | Examples |
 |---|---|---|
 | `verified` | CI-green on a Linux runner, no Office installed | workbook compile, read-back, grid/formula/named-range/validation/conditional-format writes |
-| `host_limited` | Requires desktop Excel (COM); the artifact is valid but the value only materializes when Excel opens it | native recalculation, chart and pivot rendering, PDF export |
+| `host_limited` | Requires a separately implemented and verified desktop Excel path | native recalculation, chart and pivot operations, PDF export |
 
 Run `dcc-mcp-excel capabilities` (or the `excel-capabilities` skill) for the
 full graded list.
@@ -48,9 +48,11 @@ on that path means the 1.0 gate — host matrix, preflight self-check,
 write-then-read-back — is verifiable in CI on a plain Linux runner instead of
 depending on a licensed desktop Office install.
 
-Desktop Excel stays the path for the things only Excel can do: evaluate a
-formula, render a chart, refresh a pivot, paginate a PDF. Those are declared
-and graded `host_limited`, never claimed as verified.
+Formula evaluation, chart and pivot operations, and PDF export are declared
+`host_limited` and are not verified by the headless path. The current headless
+compiler does not write chart or pivot objects from the IR; opening its XLSX
+in Excel does not create them. The validation warning suggesting otherwise
+should not be treated as proof that a chart was generated.
 
 ## Install
 

@@ -10,7 +10,7 @@ the headless XLSX compile + read-back path, capability grading and the
 office-host launcher. Shared machinery (protocol, IR envelope, C# COM
 runtime, jobs, security policy) comes from `dcc-mcp-office` + `dcc-mcp-core`.
 
-**Current status:** v0.1.0 — headless path live. Workbook IR → Open XML
+**Current status:** v0.1.3 — headless path live. Workbook IR → Open XML
 compile → read-back verification runs end to end with **no Excel
 installation**, and the gate runs on a Linux runner in CI. Native
 recalculation, chart/pivot rendering and PDF export are `host_limited`:

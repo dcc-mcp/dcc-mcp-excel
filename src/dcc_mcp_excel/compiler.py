@@ -6,8 +6,8 @@ validation and conditional formatting. Native recomputation, chart refresh
 and pivots require the Excel COM host and are reported as `host_limited`
 rather than being faked (see `dcc_mcp_excel.capabilities`).
 
-Nothing is silently dropped: a feature spec naming an unknown worksheet
-raises `UnknownWorksheetError` instead of being skipped.
+A feature spec naming an unknown worksheet raises `UnknownWorksheetError`.
+Recognized chart and pivot specs are not written by this headless compiler.
 
 The dependency on openpyxl is opt-in exactly like python-pptx in
 dcc-mcp-powerpoint: package import never pulls it, only this module does.
@@ -223,8 +223,8 @@ class WorkbookCompiler:
 
         Titles are sanitized on the way into the artifact (`Shots 10/06`
         becomes `Shots 10-06`), so matching a spec against the compiled title
-        silently skips it. Validate against the IR names up front instead: an
-        unwritable spec is an error, never a dropped feature.
+        silently skips it. Validate against the IR names up front instead. This
+        does not mean every recognized feature is written by this compiler.
         """
         known = [worksheet.name for worksheet in self.envelope.document.worksheets]
         known_set = set(known)
