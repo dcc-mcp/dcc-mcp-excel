@@ -26,7 +26,7 @@ classifiers = [
 
 dependencies = [
     # Release Train anchor: same core the other adapters pin.
-    "dcc-mcp-core>=0.18.2,<1.0.0",
+    "dcc-mcp-core>=0.22.2,<1.0.0",
 ]
 
 [project.optional-dependencies]
@@ -46,7 +46,7 @@ dev = [
     "pywin32>=306; sys_platform == 'win32'",
 ]
 sidecar = [
-    "dcc-mcp-server>=0.17.43",
+    "dcc-mcp-server>=0.22.2",
 ]
 
 [project.urls]
