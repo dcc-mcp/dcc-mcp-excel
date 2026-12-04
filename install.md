@@ -13,12 +13,13 @@ heartbeats; this package owns Excel skill packs and workstation generation.
   a CI runner with no Office installed.
 - Desktop Microsoft Excel is required only for the `host_limited` surfaces:
   native formula recalculation, chart and pivot rendering, and PDF export.
-- Current `dcc-mcp-cli` and `dcc-mcp-server` from the same DCC-MCP release.
+- Current `dccmcp` CLI and `dcc-mcp-server` from the same DCC-MCP release.
+  The older `dcc-mcp-cli` name remains a compatibility alias.
 
 Confirm the runtime before installing the adapter:
 
 ```powershell
-dcc-mcp-cli doctor
+dccmcp doctor
 dcc-mcp-server --version
 ```
 
@@ -58,15 +59,15 @@ Registration is not proven by package installation. Verify the live route in
 order, copying the tool slug returned by `search` rather than constructing it:
 
 ```powershell
-dcc-mcp-cli doctor
-dcc-mcp-cli list
-dcc-mcp-cli wait-ready --dcc-type excel
-dcc-mcp-cli search --dcc-type excel --query "generate workbook"
-dcc-mcp-cli describe <slug-from-search>
+dccmcp doctor
+dccmcp list
+dccmcp wait-ready --dcc-type excel
+dccmcp search --dcc-type excel --query "generate workbook"
+dccmcp describe <slug-from-search>
 ```
 
 If `list` has no Excel row, inspect the adapter process output and the log
-paths reported by `dcc-mcp-cli doctor`. Do not fall back to generic desktop
+paths reported by `dccmcp doctor`. Do not fall back to generic desktop
 automation.
 
 ## Known limits
