@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.1.4](https://github.com/dcc-mcp/dcc-mcp-excel/compare/v0.1.3...v0.1.4) (2026-12-05)
+
+
+### Bug Fixes
+
+* require dcc-mcp-core 0.22.2 for the shared registry ([#15](https://github.com/dcc-mcp/dcc-mcp-excel/issues/15)) ([2eb3374](https://github.com/dcc-mcp/dcc-mcp-excel/commit/2eb337438e0eefb9e70e959978566f72ba8534d2))
+
+
+### Documentation
+
+* clarify Excel chart and pivot limitations ([0ed61da](https://github.com/dcc-mcp/dcc-mcp-excel/commit/0ed61dae7c8adab14a4a2c245b4b2b47bd10d470))
+* clarify headless workbook limits ([e9fe9f9](https://github.com/dcc-mcp/dcc-mcp-excel/commit/e9fe9f979b1d52d334828a17b3a6fa9aa6eb95d5))
+* refresh the generated DCC-MCP host matrix pointer ([a2704ef](https://github.com/dcc-mcp/dcc-mcp-excel/commit/a2704ef2ea2abbadb6349e83d81fc4888d89dae1))
+* refresh the generated DCC-MCP host matrix pointer ([5dcdb59](https://github.com/dcc-mcp/dcc-mcp-excel/commit/5dcdb59c3545375e58bdc81b806bfdc3dfda0708))
+* refresh the generated DCC-MCP host matrix pointer ([#10](https://github.com/dcc-mcp/dcc-mcp-excel/issues/10)) ([84fe2a6](https://github.com/dcc-mcp/dcc-mcp-excel/commit/84fe2a6cb8a8c6e37b1b766dd77dcf5cc6ddc990))
+* scope worksheet reference validation ([a532713](https://github.com/dcc-mcp/dcc-mcp-excel/commit/a5327133bf0a1ca6461622db4dae85233fb6eac1))
+
 ## [0.1.3](https://github.com/dcc-mcp/dcc-mcp-excel/compare/v0.1.2...v0.1.3) (2026-10-17)
 
 
