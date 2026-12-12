@@ -88,7 +88,7 @@ def main(argv: Sequence[str] | None = None) -> None:
 
     parser = argparse.ArgumentParser(
         prog="dcc-mcp-excel",
-        description="Standalone Excel adapter (thin layer over the dcc-mcp-office runtime)",
+        description="DCC Buddy for Excel — Workbook compilation and verification.",
     )
     sub = parser.add_subparsers(dest="command", required=True)
     c = sub.add_parser("compile", help="Workbook IR JSON -> XLSX via the shared office host")

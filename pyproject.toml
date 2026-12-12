@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "dcc-mcp-excel"
 version = "0.1.4"
-description = "Excel adapter for the DCC-MCP ecosystem — headless Workbook IR to XLSX compile with read-back verification over the dcc-mcp-office runtime"
+description = "DCC Buddy for Excel — Headless Workbook IR compilation and XLSX read-back verification"
 authors = [{ name = "Long Hao", email = "hal.long@outlook.com" }]
 readme = "README.md"
 license = { text = "MIT" }
@@ -57,6 +57,9 @@ dcc-mcp-excel = "dcc_mcp_excel._standalone_entry:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/dcc_mcp_excel"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"docs/assets" = "dcc_mcp_excel/artwork"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "source": "dcc-mcp/artwork",
+  "revision": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+  "parent": "0.2.0-rc.1",
+  "host": "excel",
+  "product": "DCC Buddy for Excel",
+  "manifest": "studio/adapters/manifest.json",
+  "manifestSha256": "29e3a18cd433cdf2c53e8a2fc39cbd134d61b2cbda1989c59490e35a804f4e74",
+  "status": "candidate",
+  "signoff": "pending",
+  "usage": {
+    "readmes": [
+      "README.md"
+    ],
+    "installation": "install.md",
+    "wheel": "dcc_mcp_excel/artwork",
+    "colors": "unchanged",
+    "minimumWidth": {
+      "lockup": 480,
+      "icon": 16
+    }
+  },
+  "files": [
+    {
+      "source": "studio/adapters/excel/lockup-light.svg",
+      "path": "docs/assets/dcc-buddy-excel.svg",
+      "sha256": "e2861648fce099efe0001115316cf9d7706ea9b934b10ca88250f0b2dd4d3f1e"
+    },
+    {
+      "source": "studio/adapters/excel/lockup-dark.svg",
+      "path": "docs/assets/dcc-buddy-excel-dark.svg",
+      "sha256": "1e70de8a7b47ec368e5890f90a7eff02a16c6d2742f64c674f89bf6c1eac9435"
+    },
+    {
+      "source": "studio/adapters/excel/icon-light.svg",
+      "path": "docs/assets/dcc-buddy-excel-icon.svg",
+      "sha256": "552e45912daa3f08c6c8f7feea8d781fc7bd68375132dfd35265da4c282178aa"
+    },
+    {
+      "source": "studio/adapters/excel/icon-dark.svg",
+      "path": "docs/assets/dcc-buddy-excel-icon-dark.svg",
+      "sha256": "ccef91f9bf8e882318d1b9c4790ad64cdf9933a9f84f042283a8cf3c861c01f7"
+    }
+  ]
+}
