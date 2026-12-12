@@ -1,10 +1,10 @@
 # DCC Buddy for Excel
 
 <picture>
-  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-excel-icon-dark.svg" width="32" height="32">
-  <source media="(max-width: 540px)" srcset="docs/assets/dcc-buddy-excel-icon.svg" width="32" height="32">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-excel-dark.svg">
-  <img src="docs/assets/dcc-buddy-excel.svg" alt="DCC Buddy for Excel" width="600">
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/excel/icon-dark.svg" width="32" height="32">
+  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/excel/icon-light.svg" width="32" height="32">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/excel/lockup-dark.svg">
+  <img src="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/excel/lockup-light.svg" alt="DCC Buddy for Excel" width="600">
 </picture>
 
 Excel adapter for the DCC-MCP ecosystem — the **thin application layer** over
@@ -65,8 +65,8 @@ should not be treated as proof that a chart was generated.
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-excel-icon-dark.svg">
-    <img src="docs/assets/dcc-buddy-excel-icon.svg" width="32" height="32" alt="" align="middle">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/excel/icon-dark.svg">
+    <img src="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/excel/icon-light.svg" width="32" height="32" alt="" align="middle">
   </picture>
   See the <a href="install.md">installation guide</a> for the out-of-process service. The headless path requires no Excel add-in.
 </p>
