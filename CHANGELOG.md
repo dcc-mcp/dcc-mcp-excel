@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.5](https://github.com/dcc-mcp/dcc-mcp-excel/compare/v0.1.4...v0.1.5) (2026-12-12)
+
+
+### Features
+
+* refresh DCC Buddy branding for Excel ([1770554](https://github.com/dcc-mcp/dcc-mcp-excel/commit/17705548b5616b8aec8b571338ad02a408281530))
+* refresh DCC Buddy branding for Excel ([e8612e9](https://github.com/dcc-mcp/dcc-mcp-excel/commit/e8612e9a7f173f7f997be555fae90b3b417ceb36))
+
+
+### Documentation
+
+* pin published package images to the artwork revision ([ae6bd15](https://github.com/dcc-mcp/dcc-mcp-excel/commit/ae6bd15cfc38fe564309d07d9c3cbcf74a92347a))
+
 ## [0.1.4](https://github.com/dcc-mcp/dcc-mcp-excel/compare/v0.1.3...v0.1.4) (2026-12-05)
 
 
