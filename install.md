@@ -1,4 +1,12 @@
-# Install the Excel adapter
+# Install DCC Buddy for Excel
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-excel-icon-dark.svg">
+    <img src="docs/assets/dcc-buddy-excel-icon.svg" width="32" height="32" alt="" align="middle">
+  </picture>
+  <code>dcc-mcp-excel</code>
+</p>
 
 The adapter is an out-of-process Excel service. It does not install an Office
 add-in and it never attaches to a user-owned Excel process. The official

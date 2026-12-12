@@ -1,4 +1,11 @@
-# dcc-mcp-excel
+# DCC Buddy for Excel
+
+<picture>
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-excel-icon-dark.svg" width="32" height="32">
+  <source media="(max-width: 540px)" srcset="docs/assets/dcc-buddy-excel-icon.svg" width="32" height="32">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-excel-dark.svg">
+  <img src="docs/assets/dcc-buddy-excel.svg" alt="DCC Buddy for Excel" width="600">
+</picture>
 
 Excel adapter for the DCC-MCP ecosystem — the **thin application layer** over
 [dcc-mcp-office](https://github.com/dcc-mcp/dcc-mcp-office): structured
@@ -55,6 +62,14 @@ in Excel does not create them. The validation warning suggesting otherwise
 should not be treated as proof that a chart was generated.
 
 ## Install
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-excel-icon-dark.svg">
+    <img src="docs/assets/dcc-buddy-excel-icon.svg" width="32" height="32" alt="" align="middle">
+  </picture>
+  See the <a href="install.md">installation guide</a> for the out-of-process service. The headless path requires no Excel add-in.
+</p>
 
 ```bash
 pip install "dcc-mcp-excel"
