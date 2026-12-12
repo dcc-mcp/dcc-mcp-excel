@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dcc-mcp-excel"
-version = "0.1.4"
+version = "0.1.5"
 description = "DCC Buddy for Excel — Headless Workbook IR compilation and XLSX read-back verification"
 authors = [{ name = "Long Hao", email = "hal.long@outlook.com" }]
 readme = "README.md"
