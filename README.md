@@ -56,10 +56,35 @@ should not be treated as proof that a chart was generated.
 
 ## Install
 
+Install and update the official `dccmcp` CLI first. It is the standard path
+for controlling DCC-MCP adapters and skills; `dcc-mcp-cli` remains a
+compatibility alias for existing automation.
+
+Linux and macOS:
+
+```bash
+curl -fL https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.sh -o install-cli.sh
+cat install-cli.sh
+sh ./install-cli.sh
+```
+
+Windows PowerShell:
+
+```powershell
+Invoke-WebRequest https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.ps1 -OutFile .\install-cli.ps1
+Get-Content -Raw .\install-cli.ps1
+& .\install-cli.ps1
+```
+
+Then install the adapter and enable the headless skill packs:
+
 ```bash
 pip install "dcc-mcp-excel"
 # headless compilation needs the openpyxl extra:
 pip install "dcc-mcp-excel[headless]"
+dccmcp doctor
+dccmcp wait-ready --dcc-type excel
+dccmcp search --dcc-type excel --query "generate workbook"
 ```
 
 See [install.md](./install.md) for the verified live route.
@@ -72,7 +97,7 @@ See [install.md](./install.md) for the verified live route.
 - `excel-capabilities` — the graded capability report plus the host matrix and
   the start-up preflight self-check.
 
-## Agent usage (via dcc-mcp-cli / gateway)
+## Agent usage (via dccmcp / gateway)
 
 1. Start the registered adapter (the launcher binds the bundled skill packs
    and script runtime to the official `dcc-mcp-server`):
@@ -85,7 +110,7 @@ See [install.md](./install.md) for the verified live route.
    ```
 3. Validate the packs with the official linter:
    ```bash
-   dcc-mcp-cli lint src/dcc_mcp_excel/skills --warnings-as-errors --non-interactive
+   dccmcp lint src/dcc_mcp_excel/skills --warnings-as-errors --non-interactive
    ```
 
 ## From production tracking to a spreadsheet
