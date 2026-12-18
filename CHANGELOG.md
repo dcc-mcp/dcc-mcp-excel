@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.6](https://github.com/dcc-mcp/dcc-mcp-excel/compare/v0.1.5...v0.1.6) (2026-12-18)
+
+
+### Documentation
+
+* clarify dccmcp install prerequisites and step order ([5ba9df7](https://github.com/dcc-mcp/dcc-mcp-excel/commit/5ba9df70584f795d1cfb6bf81a0170f06b25774b))
+* make dccmcp the standard install path ([988ae88](https://github.com/dcc-mcp/dcc-mcp-excel/commit/988ae880c203f1c3c81ba42e2e0ab135999dd694))
+* make dccmcp the standard install path ([b2845d0](https://github.com/dcc-mcp/dcc-mcp-excel/commit/b2845d0bce3e9024bb9d5bd264af448a1a8ca92e))
+
 ## [0.1.5](https://github.com/dcc-mcp/dcc-mcp-excel/compare/v0.1.4...v0.1.5) (2026-12-12)
 
 
