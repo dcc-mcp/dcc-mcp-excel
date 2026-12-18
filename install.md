@@ -63,7 +63,8 @@ py -m venv .venv
 
 ## Verification
 
-Registration is not proven by package installation. Verify the live route in
+Registration is not proven by package installation. Start the adapter in a
+separate terminal first (`dcc-mcp-excel serve`), then verify the live route in
 order, copying the tool slug returned by `search` rather than constructing it:
 
 ```powershell

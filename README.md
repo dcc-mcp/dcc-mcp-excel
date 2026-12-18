@@ -75,7 +75,7 @@ Install and update the official `dccmcp` CLI first. It is the standard path
 for controlling DCC-MCP adapters and skills; `dcc-mcp-cli` remains a
 compatibility alias for existing automation.
 
-Linux and macOS:
+Linux (x86-64) and macOS:
 
 ```bash
 curl -fL https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.sh -o install-cli.sh
@@ -91,6 +91,10 @@ Get-Content -Raw .\install-cli.ps1
 & .\install-cli.ps1
 ```
 
+The `dccmcp` CLI does not install the live service. To run an Excel adapter,
+also install `dcc-mcp-server` from the same DCC-MCP release (see
+[install.md](./install.md) to confirm the matching version).
+
 Then install the adapter and enable the headless skill packs:
 
 ```bash
@@ -98,11 +102,11 @@ pip install "dcc-mcp-excel"
 # headless compilation needs the openpyxl extra:
 pip install "dcc-mcp-excel[headless]"
 dccmcp doctor
-dccmcp wait-ready --dcc-type excel
-dccmcp search --dcc-type excel --query "generate workbook"
 ```
 
-See [install.md](./install.md) for the verified live route.
+`wait-ready` and `search` need a running adapter: start `dcc-mcp-excel serve`
+in another terminal before using them. See [install.md](./install.md) for the
+verified live route and the full step order.
 
 ## Skill packs
 
