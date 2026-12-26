@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/dcc-mcp/dcc-mcp-excel/compare/v0.1.6...v0.1.7) (2026-12-26)
+
+
+### Documentation
+
+* refresh the generated DCC Buddy host matrix pointer ([#20](https://github.com/dcc-mcp/dcc-mcp-excel/issues/20)) ([f0d5eb3](https://github.com/dcc-mcp/dcc-mcp-excel/commit/f0d5eb3402c52126bb44a1999597b2c76d0458cf))
+
 ## [0.1.6](https://github.com/dcc-mcp/dcc-mcp-excel/compare/v0.1.5...v0.1.6) (2026-12-18)
 
 
